@@ -5,7 +5,7 @@
 > **Unofficial portfolio demo.** Built on the public website of London Education Centre (LEC), Qatar,
 > to show how an AI agent could handle admissions enquiries. Not affiliated with or endorsed by LEC.
 
-**Live demo:** _add your Render link here_ · Website widget demo: `/widget-demo.html` · Staff dashboard: `/staff.html`
+**Try it:** follow the run steps below, then open the chat at `/` · Website widget demo: `/widget-demo.html` · Staff dashboard: `/staff.html`
 
 An AI agent that answers parents' and students' questions about tuition (IGCSE, IB, A Level, SAT,
 home and online tutoring, branches, office hours), recommends a study plan, and **books LEC's free
