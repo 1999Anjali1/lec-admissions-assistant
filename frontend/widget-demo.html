@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%8E%93%3C/text%3E%3C/svg%3E">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Website widget demo – Admissions Assistant</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #172033; background: #f7f8fb; }
+    .banner { background: #fff7e6; color: #7a4b00; font-size: 12.5px; padding: 7px 16px; text-align: center; border-bottom: 1px solid #f3dfb5; }
+    .nav { background: #fff; border-bottom: 1px solid #e5e8ef; }
+    .nav div { max-width: 1040px; margin: 0 auto; padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-weight: 800; font-size: 18px; letter-spacing: .2px; color: #334155; }
+    .nav span { color: #64748b; font-size: 14px; margin-inline-start: 18px; }
+    .hero { max-width: 1040px; margin: 0 auto; padding: 56px 20px 32px; display: grid; grid-template-columns: 1.2fr 1fr; gap: 32px; align-items: center; }
+    .hero h1 { font-size: 36px; margin: 0 0 12px; line-height: 1.15; }
+    .hero p { color: #475569; line-height: 1.6; margin: 0 0 18px; }
+    .ph { height: 220px; border-radius: 18px; background: repeating-linear-gradient(45deg, #e8edf5, #e8edf5 12px, #f1f4f9 12px, #f1f4f9 24px); display: grid; place-items: center; color: #94a3b8; font-size: 14px; }
+    .grid { max-width: 1040px; margin: 0 auto; padding: 8px 20px 40px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .box { background: #fff; border: 1px solid #e5e8ef; border-radius: 14px; padding: 18px; }
+    .box b { display: block; margin-bottom: 6px; } .box span { color: #64748b; font-size: 14px; line-height: 1.5; }
+    .install { max-width: 1040px; margin: 0 auto 120px; padding: 0 20px; }
+    .install .box { border-color: #c9dcf3; background: #f5f9ff; }
+    pre { background: #0f172a; color: #e2e8f0; padding: 14px 16px; border-radius: 12px; overflow-x: auto; font-size: 13.5px; margin: 10px 0; }
+    button.copy { font: inherit; font-size: 13px; border: 1px solid #1d4e89; background: #fff; color: #1d4e89; border-radius: 10px; padding: 6px 12px; cursor: pointer; }
+    a { color: #1d4e89; }
+    @media (max-width: 760px) { .hero, .grid { grid-template-columns: 1fr; } .hero h1 { font-size: 28px; } .nav span { display: none; } }
+  </style>
+</head>
+<body>
+  <div class="banner">Example page: shows how the Admissions Assistant would sit on a school's own website. Unofficial portfolio demo, not affiliated with LEC.</div>
+  <nav class="nav"><div><span class="logo">Your School Website</span><div><span>Courses</span><span>Tutors</span><span>Contact</span></div></div></nav>
+
+  <section class="hero">
+    <div>
+      <h1>Your existing website, with an AI admissions assistant added</h1>
+      <p>Parents click the chat button in the corner, get instant answers about courses, tutors and centres in English or Arabic, and book a free assessment. Each booking goes to the staff dashboard as a lead.</p>
+      <p><b>Try it: click "Questions? Ask us" in the bottom corner.</b></p>
+    </div>
+    <div class="ph">(your website content)</div>
+  </section>
+
+  <section class="grid">
+    <div class="box"><b>One line to install</b><span>No changes to the existing website. The chat loads only when a visitor opens it, so the page stays fast.</span></div>
+    <div class="box"><b>Answers 24/7</b><span>Grounded in the centre's published information, with sources, and never invents fees or promises grades.</span></div>
+    <div class="box"><b>Captures leads</b><span>Free-assessment bookings and callback requests are saved with the same fields as the enquiry form.</span></div>
+  </section>
+
+  <section class="install">
+    <div class="box">
+      <b>Add it to any website</b>
+      <span>Paste this before the closing &lt;/body&gt; tag. Optional: <code>data-lang="ar"</code> to open in Arabic, <code>data-color</code> for the button colour.</span>
+      <pre id="snippet"></pre>
+      <button class="copy" type="button" id="copy">Copy code</button>
+      <span id="copied" style="margin-inline-start:8px"></span>
+      <p style="margin:14px 0 0"><a href="/">Open the full-page assistant</a> · <a href="/staff.html">Staff dashboard</a></p>
+    </div>
+  </section>
+
+  <script>
+    var code = '<script src="' + location.origin + '/widget.js" defer><\/script>';
+    document.getElementById("snippet").textContent = code;
+    document.getElementById("copy").onclick = function () {
+      (navigator.clipboard ? navigator.clipboard.writeText(code) : Promise.reject()).then(
+        function () { document.getElementById("copied").textContent = "Copied ✓"; },
+        function () { document.getElementById("copied").textContent = "Select the code above and copy it."; });
+    };
+  </script>
+  <script src="widget.js" defer></script>
+</body>
+</html>

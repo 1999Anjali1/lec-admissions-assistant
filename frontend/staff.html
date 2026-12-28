@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%8E%93%3C/text%3E%3C/svg%3E">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Staff – leads from the Admissions Assistant (demo)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="demo-banner">Unofficial portfolio demo. Not affiliated with or endorsed by London Education Centre.</div>
+  <main class="staff-shell">
+    <h1>Leads from the Admissions Assistant</h1>
+    <p class="sub">Free assessment bookings and callback requests captured in chat, with the same fields as LEC's enquiry form.</p>
+
+    <form id="login" class="toolbar">
+      <input id="token" type="password" placeholder="Staff token" autocomplete="current-password" required>
+      <button type="submit">Open</button>
+      <span id="login-error" class="error"></span>
+    </form>
+
+    <section id="board" hidden>
+      <div class="stats" id="stats"></div>
+      <div class="toolbar">
+        <select id="filter">
+          <option value="">All statuses</option><option value="new">New</option>
+          <option value="contacted">Contacted</option><option value="closed">Closed</option>
+        </select>
+        <button id="refresh" class="ghost" type="button">Refresh</button>
+        <button id="csv" class="ghost" type="button">Export CSV</button>
+      </div>
+      <div style="overflow-x:auto">
+        <table>
+          <thead><tr><th>Ref</th><th>When</th><th>Type</th><th>Name</th><th>Phone</th><th>Service</th>
+            <th>Grade / subjects</th><th>Mode</th><th>Preferred time</th><th>Status</th><th>Chat</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+    <dialog id="chat-dialog"><div id="chat-body"></div><button id="close-dialog" type="button">Close</button></dialog>
+  </main>
+  <script src="staff.js"></script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+{
+  "_note": "Collected by hand from LEC's public website (lec.qa) on 28 Dec 2026 for an unofficial portfolio demo. Facts only; no fees are published by LEC.",
+  "centre": {
+    "name": "London Education Centre (LEC)",
+    "founded": 2008,
+    "summary": "Specialist tuition centre in Qatar, founded in 2008, supporting students from KG to Grade 12 across British, American, IB, IGCSE, A-Level, Edexcel, AP, SABIS and Qatar Independent school curricula.",
+    "website": "https://lec.qa",
+    "memberships": [
+      "Corporate Member of The Tutors' Association (UK)",
+      "Business Member of Qualified Tutors (UK)",
+      "Official IELTS Partnership Programme affiliate of the British Council"
+    ],
+    "source": "https://lec.qa/about"
+  },
+  "contact": {
+    "phone": "+974 70 643 300",
+    "whatsapp": "+974 70 643 300",
+    "whatsapp_link": "https://wa.me/97470643300",
+    "email": "info@lec.qa",
+    "booking_link": "https://lec.qa/contact#send-message",
+    "office_hours": {
+      "saturday_to_thursday": "9:00 AM to 9:00 PM",
+      "friday": "2:00 PM to 9:00 PM"
+    },
+    "response_time": "Consultants reply to enquiries within 24 hours.",
+    "source": "https://lec.qa/contact"
+  },
+  "branches": [
+    {
+      "id": "thumama",
+      "name": "Thumama centre",
+      "address": "Building No 8, Street 924, Al Thumama, Doha",
+      "phone": "+974 70 643 300",
+      "map": "https://maps.app.goo.gl/BazW8m4sx24ockNs7",
+      "source": "https://lec.qa/contact"
+    },
+    {
+      "id": "bani_hajir",
+      "name": "Bani Hajir centre",
+      "address": "Building No 77, Street No 110, Bani Hajir Al Gharrafa, Al Rayyan",
+      "phone": "+974 70 698 788",
+      "map": "https://maps.app.goo.gl/m5YqD1Y36HjSdX2f7",
+      "source": "https://lec.qa/contact"
+    }
+  ],
+  "delivery_modes": [
+    {"id": "home", "name": "1:1 home tutoring", "details": "A tutor comes to the student's home in Doha and surrounding areas, including West Bay, The Pearl and Lusail. Female tutors are available."},
+    {"id": "centre", "name": "Centre-based classes", "details": "Classes at the Thumama or Bani Hajir centre, including premium batches. Groups are capped at 4 to 5 students."},
+    {"id": "online", "name": "Online learning", "details": "Live one-to-one online sessions with a whiteboard, screen sharing and session recordings. A laptop, tablet or desktop is enough."}
+  ],
+  "subjects": {
+    "Languages": ["English", "Arabic", "French"],
+    "Sciences": ["Physics", "Chemistry", "Biology", "Environmental Management", "ESS"],
+    "Mathematics": ["Math", "Calculus"],
+    "ICT & Technology": ["ICT", "Computer Science", "IT"],
+    "Humanities": ["Geography", "Global Perspective", "Islamic Studies", "Travel & Tourism"],
+    "Business & Applied": ["Business", "Food and Nutrition"]
+  },
+  "courses": [
+    {
+      "id": "school-tuition",
+      "name": "School Tuition (All Curricula)",
+      "curricula": ["British", "American", "IB", "AP", "SABIS", "Qatar Independent"],
+      "levels": "All grades, KG to Grade 12",
+      "summary": "Tuition for all subjects and grades across British, American, IB, AP, SABIS and independent school systems, with homework help and revision support.",
+      "url": "https://lec.qa/courses/school-tuition"
+    },
+    {
+      "id": "igcse",
+      "name": "IGCSE Tuition",
+      "curricula": ["Cambridge", "Edexcel"],
+      "levels": "Years 10 and 11 (ages 14 to 16)",
+      "summary": "Exam-focused Cambridge and Edexcel IGCSE tuition with past-paper practice.",
+      "url": "https://lec.qa/courses/cambridge-igcse"
+    },
+    {
+      "id": "a-levels",
+      "name": "AS & A Level",
+      "curricula": ["Cambridge", "Edexcel"],
+      "levels": "AS and A Level (Years 12 and 13)",
+      "summary": "Cambridge and Edexcel AS and A Level tuition aimed at university preparation, with exam technique training. The exam board is confirmed at enrolment.",
+      "url": "https://lec.qa/courses/a-levels"
+    },
+    {
+      "id": "ib",
+      "name": "IB Tuition",
+      "curricula": ["IB"],
+      "levels": "Primary Years (PYP), Middle Years (MYP) and Diploma Programme (DP, ages 16 to 18)",
+      "summary": "Support across the IB Primary Years, Middle Years and Diploma Programme, including HL and SL subjects, Internal Assessments (IA), the Extended Essay and Theory of Knowledge (TOK).",
+      "url": "https://lec.qa/courses/ib-diploma"
+    },
+    {
+      "id": "edexcel",
+      "name": "Edexcel International",
+      "curricula": ["Edexcel"],
+      "levels": "Pearson Edexcel International GCSE and A Level",
+      "summary": "Pearson Edexcel International GCSE and A Level tuition, preparing students for multiple exam sessions.",
+      "url": "https://lec.qa/courses/edexcel"
+    },
+    {
+      "id": "british",
+      "name": "British Curriculum",
+      "curricula": ["British"],
+      "levels": "Key Stage 3 to A Level",
+      "summary": "National Curriculum support from Key Stage 3 to A Level, including GCSE and A Level exam preparation.",
+      "url": "https://lec.qa/courses/british"
+    },
+    {
+      "id": "other-curricula",
+      "name": "Other Curricula",
+      "curricula": ["SABIS", "AP", "Qatar Independent"],
+      "levels": "School years",
+      "summary": "Tuition for SABIS, Advanced Placement (AP), Qatar Independent schools and other curricula.",
+      "url": "https://lec.qa/courses/other-curricula"
+    },
+    {
+      "id": "sat",
+      "name": "SAT Preparation",
+      "curricula": ["Entrance exam"],
+      "levels": "High school students applying to university",
+      "summary": "SAT preparation covering Math and Evidence-Based Reading and Writing, with full-length mock tests and an optional essay module.",
+      "url": "https://lec.qa/courses/sat-preparation"
+    },
+    {
+      "id": "act",
+      "name": "ACT Preparation",
+      "curricula": ["Entrance exam"],
+      "levels": "High school students applying to university",
+      "summary": "ACT preparation covering all four sections (English, Math, Reading and Science), with an optional writing module.",
+      "url": "https://lec.qa/courses/act-preparation"
+    }
+  ],
+  "faqs": [
+    {"q": "How much are the fees?", "a": "LEC does not publish fixed fees. Fees depend on the level, subject, session length and tutor, and are discussed at the initial consultation. Package rates are available.", "source": "https://lec.qa/faq"},
+    {"q": "Is there a free assessment or trial?", "a": "Yes. New students are offered a free diagnostic assessment before tutoring starts.", "source": "https://lec.qa/faq"},
+    {"q": "How do I enrol?", "a": "Contact LEC, take the free diagnostic assessment, get matched with a suitable tutor, schedule sessions, then start learning.", "source": "https://lec.qa/faq"},
+    {"q": "How many sessions per week are recommended?", "a": "One session a week for ongoing support, two sessions a week to improve a grade, and three or more for intensive exam preparation.", "source": "https://lec.qa/faq"},
+    {"q": "How big are the groups?", "a": "Centre groups are capped at 4 to 5 students. One-to-one tutoring is also available at home, online or at the centre.", "source": "https://lec.qa/faq"},
+    {"q": "Can my child start in the middle of the school year?", "a": "Yes. LEC accepts students who start mid-year.", "source": "https://lec.qa/faq"},
+    {"q": "Do you guarantee grades?", "a": "No. LEC does not guarantee grades, but parents receive session summaries and periodic progress reports.", "source": "https://lec.qa/faq"},
+    {"q": "How are tutors selected?", "a": "Tutors are selected through degree verification, exam-board knowledge checks, a teaching observation and a background check.", "source": "https://lec.qa/faq"},
+    {"q": "Do you teach primary-age students?", "a": "Yes. Primary-age students are accepted, with shorter sessions.", "source": "https://lec.qa/faq"},
+    {"q": "Which areas does home tuition cover?", "a": "Home tuition covers Doha and surrounding areas, including West Bay, The Pearl and Lusail. Female tutors are available.", "source": "https://lec.qa/faq"},
+    {"q": "How does online tuition work?", "a": "Online sessions are live and one-to-one, with a digital whiteboard, screen sharing and recordings. A laptop, tablet or desktop is enough. Online tuition is also available across Saudi Arabia.", "source": "https://lec.qa/faq"},
+    {"q": "How will I know my child is progressing?", "a": "Parents receive session summaries and periodic progress reports.", "source": "https://lec.qa/faq"},
+    {"q": "Which exam board will my child follow for A Level?", "a": "LEC has both Cambridge and Edexcel tutors. The exam board is confirmed at enrolment.", "source": "https://lec.qa/faq"},
+    {"q": "Do you help with homework?", "a": "Yes. School tuition includes homework help and revision support, as well as exam preparation.", "source": "https://lec.qa/courses"}
+  ],
+  "not_published": [
+    "fees and prices",
+    "class timetables and exact start dates",
+    "refund policy",
+    "payment methods",
+    "demo class policy"
+  ]
+}
